@@ -14,8 +14,8 @@ import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
  * 这里我们为 SinkBlockEntity 注册 {@code IFluidHandler} 能力，
  * 使得管道等自动化设备可以通过 NeoForge 的 Capability 系统与水槽交互。
  * <p>
- * 注意：此类不使用 {@code @EventBusSubscriber}（1.21.1 中已弃用 {@code bus} 参数），
- * 而是在主类构造函数中通过 {@code modEventBus.addListener()} 手动注册。
+ * 注意：此类不使用 {@code @EventBusSubscriber}，而是在主类构造函数中通过
+ * {@code modEventBus.addListener()} 手动注册到 MOD 事件总线。
  */
 public class ModCapabilities {
 

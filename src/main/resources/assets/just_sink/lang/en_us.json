@@ -1,4 +1,13 @@
 {
   "itemGroup.just_sink": "Just Sink",
-  "block.just_sink.sink": "Sink"
+  "block.just_sink.sink": "Sink",
+  "subtitles.just_sink.sink_rotate": "Sink rotates",
+  "just_sink.configuration.title": "Just Sink Configuration",
+  "just_sink.configuration.open": "Open Configuration",
+  "just_sink.configuration.mode": "Active Push Mode",
+  "just_sink.configuration.interval_ticks": "Push Interval (ticks)",
+  "just_sink.configuration.amount_mb": "Push Amount (mB)",
+  "just_sink.configuration.infinite_water": "Infinite Water",
+  "just_sink.configuration.reload": "Reload Datapacks",
+  "just_sink.configuration.reload.tooltip": "Reload datapacks so config-dependent recipes take effect (singleplayer / requires permission on servers)"
 }

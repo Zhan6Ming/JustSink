@@ -1,12 +1,12 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_water_bucket": {
+    "has_bucket": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "minecraft:water_bucket"
+            "items": "minecraft:bucket"
           }
         ]
       }
@@ -14,12 +14,13 @@
   },
   "requirements": [
     [
-      "has_water_bucket"
+      "has_bucket"
     ]
   ],
   "rewards": {
     "recipes": [
-      "just_sink:sink"
+      "just_sink:sink",
+      "just_sink:sink_no_water"
     ]
   }
 }

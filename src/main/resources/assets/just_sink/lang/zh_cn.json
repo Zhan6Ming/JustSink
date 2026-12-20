@@ -1,4 +1,13 @@
 {
   "itemGroup.just_sink": "Just Sink",
-  "block.just_sink.sink": "水槽"
+  "block.just_sink.sink": "水槽",
+  "subtitles.just_sink.sink_rotate": "水槽旋转",
+  "just_sink.configuration.title": "Just Sink 配置",
+  "just_sink.configuration.open": "打开配置",
+  "just_sink.configuration.mode": "主动输水模式",
+  "just_sink.configuration.interval_ticks": "输水间隔（tick）",
+  "just_sink.configuration.amount_mb": "单次输水量（mB）",
+  "just_sink.configuration.infinite_water": "无限供水",
+  "just_sink.configuration.reload": "重载数据包",
+  "just_sink.configuration.reload.tooltip": "重新加载数据包，使配置相关的配方立即生效（单机；服务器需权限）"
 }

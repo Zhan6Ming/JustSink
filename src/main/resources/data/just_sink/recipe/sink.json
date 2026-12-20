@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
-  "unlock": [
+  "neoforge:conditions": [
     {
-      "item": "minecraft:water_bucket"
+      "type": "just_sink:infinite_water"
     }
   ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
   "pattern": [
     "PIP",
     "WIW",
