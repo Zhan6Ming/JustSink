@@ -34,7 +34,7 @@
 | 1.18.2 | ✅ | ✅ | | forge |
 | 1.16.5 | ✅ | ✅ | | forge |
 
-## 🤖 开发工具说明
+## 🐖 开发工具说明
 
 > **本项目前期由 [Roo Code (CE)](https://plugins.jetbrains.com/plugin/30824-roo-code-ce-) 辅助开发，目前使用 [Kilo Code](https://kilocode.ai/) 辅助开发。**
 
