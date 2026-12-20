@@ -6,10 +6,10 @@
 
 # JustSink
 
-**A simple sink block mod for Minecraft**
+**Just adds a simple and beautiful sink to Minecraft.**
 
-<img src="https://img.shields.io/badge/Minecraft-1.21.1-green?style=flat-square" alt="Minecraft 1.21.1">
-<img src="https://img.shields.io/badge/NeoForge-21.1.230-blue?style=flat-square" alt="NeoForge">
+<a href="https://www.curseforge.com/minecraft/mc-mods/justsink"><img src="https://img.shields.io/curseforge/dt/1585025?logo=curseforge&label=&suffix=%20&style=flat&color=242629&labelColor=F16436&logoColor=1C1C1C" alt="CurseForge"></a>
+<a href="https://modrinth.com/mod/justsink"><img src="https://img.shields.io/modrinth/dt/justsink?logo=modrinth&label=&suffix=%20&style=flat&color=242629&labelColor=5CA424&logoColor=1C1C1C" alt="Modrinth"></a>
 <img src="https://img.shields.io/badge/License-BSD%203--Clause-orange?style=flat-square" alt="License: BSD 3-Clause">
 
 </div>
@@ -21,16 +21,22 @@
 - 一个水槽方块
 - 无限水源 / 垃圾桶
 
-## 📦 依赖
+## 📦 支持的版本与加载器
 
-| 依赖 | 版本 | 类型 |
-| --- | --- | --- |
-| Minecraft | 1.21.1 | 必需 |
-| NeoForge | 21.1.230+ | 必需 |
+| MC\mod | 1.1.5 | 1.2.0 | 1.2.7 | api |
+| --- | --- | --- | --- | --- |
+| 26.2 | ✅ | ✅ | | fabric |
+| 26.1.2 | ✅ | ✅ | | fabric |
+| 1.21.11 | ✅ | ✅ | | fabric |
+| 1.21.1 | ✅ | ✅ | ✅ | neoforge |
+| 1.21 | ✅ | | | neoforge |
+| 1.20.1 | ✅ | ✅ | | forge/fabric |
+| 1.18.2 | ✅ | ✅ | | forge |
+| 1.16.5 | ✅ | ✅ | | forge |
 
 ## 🤖 开发工具说明
 
-> **本项目的大部分代码由 [Roo Code (CE)](https://plugins.jetbrains.com/plugin/30824-roo-code-ce-) 辅助编写。**
+> **本项目前期由 [Roo Code (CE)](https://plugins.jetbrains.com/plugin/30824-roo-code-ce-) 辅助开发，目前使用 [Kilo Code](https://kilocode.ai/) 辅助开发。**
 
 ## 📄 许可证
 
